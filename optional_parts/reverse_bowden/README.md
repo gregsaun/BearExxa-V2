@@ -1,4 +1,4 @@
-# BearExxa V2
+# BearExxa V2 Optional Part
 
 ## Reverse bowden adapter
 
@@ -29,10 +29,10 @@ The frame mount is available in two versions: standard or angled.
 
 Download all optional parts with the button at [Repo Homepage -> Optional Parts -> Official optional parts](/README.md#official-optional-parts)
 
-## Print settings
+### Print settings
 
 > [!WARNING]
-> The parts have been designed and tested with the parameters below and it is important to follow them to avoid issues like part cracking, bad bridging, not enough stiffness or wrong tolerances. You must [**calibrate your extrusion multiplier**](https://guides.bear-lab.com/Guide/Extrusion+multiplier+and+filament+diameter/8?lang=en) before printing the parts.
+> The parts have been designed and tested with the parameters below and it is important to follow them to avoid issues like part cracking, bad bridging, not enough stiffness or wrong tolerances. You must [**calibrate your extrusion multiplier**](https://www.ifixit.com/Guide/Extrusion+multiplier+and+filament+diameter/247678) before printing the parts.
 
 You can use the default PrusaSlicer print profile *0.20mm QUALITY @MK3* with 4 perimeters and 5 tops/bottoms layers and 20% infill. Otherwise, here are the parameters we recommend:
 
