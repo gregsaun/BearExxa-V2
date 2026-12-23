@@ -52,4 +52,5 @@ The file bearexxa_assembly.step contains all parts for the 13t motor gear versio
 
 The folder `motor_with_17t_step` contains the parts specific to the 17t motor gear version.
 
-  > [!NOTE] The STEP files are in the design orientation and not in the print orientation.
+> [!NOTE]
+> The STEP files are in the design orientation and not in the print orientation.
