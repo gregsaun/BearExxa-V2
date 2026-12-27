@@ -15,7 +15,7 @@
   1. [Configuration](#configuration)
   1. [Optional Parts](#optional-parts)
   1. [Official Kit](#official-kit)
-  1. [Community And Help](#community-and-help)
+  1. [Community, Help And Contact](#community-help-and-contact)
   1. [Support My Work](#support-my-work)
   1. [Credits And Thank you](#credits-and-thank-you)
   1. [License](#license)
@@ -23,13 +23,12 @@
 
 ## Introduction 
 
-This is the repository for the Bear EXtruder and X Axis version 2 also called "BearExxa V2". It improves Prusa MK3(S, S+) print quality, speed, reliability and serviceability. It's the [BearExxa V1](https://github.com/gregsaun/bear_extruder_and_x_axis) successor.
+This is the repository for the Bear EXtruder and X Axis version 2 also called "BearExxa V2". It's intended to improve Prusa MK3(S, S+) print quality, speed, reliability and serviceability. It's the [BearExxa V1](https://github.com/gregsaun/bear_extruder_and_x_axis) successor.
 
 ![BearExxa V2 left view](extra/images/assembly_01.jpg)
 
 ![BearExxa V2 right view](extra/images/assembly_02.jpg)
 
-[![OSHW CH000027 certified open source hardware](extra/oshw_cert_ch000027.png)](https://certification.oshwa.org/ch000027.html)
 
 ## Features
 
@@ -54,6 +53,8 @@ This is the repository for the Bear EXtruder and X Axis version 2 also called "B
   - Certified open source hardware by OSHWA, certification ID [CH000027](https://certification.oshwa.org/ch000027.html)
  
 :arrow_right: [Read our detailed Design Goals](extra/design_goals.md) to understand how we engineered those features.
+
+[![OSHW CH000027 certified open source hardware](extra/oshw_cert_ch000027.png)](https://certification.oshwa.org/ch000027.html)
 
 
 ## Disclaimer
@@ -87,7 +88,8 @@ The BearExxa V2 is compatible with Prusa MK3(S, S+). The original and Bear frame
   - :green_circle: Prusa MK3, MK3S and MK3S+
   - :green_circle: Original Prusa frame
   - :green_circle: Bear Upgrade frame
-  - :yellow_circle: Original firmware partially supported ([more info](doc/compatibility.md)). We provide a modified firmware for easier use
+  - :green_circle: Custom firmware
+  - :yellow_circle: Original firmware is partially supported ([more info](doc/compatibility.md)). We provide a custom firmware
   - :red_circle: Prusa MK2, MK2.5, MK2.5S
   - :red_circle: Prusa MK3(S, S+) extruder on BearExxa X axis (without BearExxa extruder)
 
@@ -157,7 +159,7 @@ Find optional parts designed by the community at [ifixit.com/Wiki/Bear_Community
 ## Official Kit
 
 > [!NOTE]
-> The official kit is not yet available. Will be sold for the first RC release.
+> The official kit is available on demand, please [contact me](#community-help-and-contact) if you like to get one.
 
 ### What's included
   - Custom extruder motor by LDO Motors (read the [Design Goals](extra/design_goals.md) for more information)
@@ -182,7 +184,7 @@ To allow flexibility on the hotend side the kit doesn't include:
   - E3D Revo nozzle
 
 
-## Community And Help
+## Community, Help And Contact
 
 - Bluesky: [@gregsaunier.bsky.social](https://bsky.app/profile/gregsaunier.bsky.social)
 - Discord server "The 602 Wasteland": [discordapp.com/invite/hYUjSnW](https://discordapp.com/invite/hYUjSnW)
@@ -190,7 +192,7 @@ To allow flexibility on the hotend side the kit doesn't include:
 - Mastodon: [fosstodon.org/@bear_lab](https://fosstodon.org/@bear_lab)
 - Patreon: [patreon.com/gregsaun](https://www.patreon.com/gregsaun)
 
-Do not hesitate to ask if you have a question.
+Do not hesitate to ask if you have a question. My DM are open.
 
 
 ## Support My Work
