@@ -23,31 +23,35 @@
 
 ## Introduction 
 
-This is the repository for the Bear EXtruder and X Axis version 2 (BearExxa V2). It improves Prusa MK2.5(S, S+) and MK3(S, S+) print quality, speed, reliability and serviceability. It's the [BearExxa V1](https://github.com/gregsaun/bear_extruder_and_x_axis) successor.
+This is the repository for the Bear EXtruder and X Axis version 2 also called "BearExxa V2". It improves Prusa MK3(S, S+) print quality, speed, reliability and serviceability. It's the [BearExxa V1](https://github.com/gregsaun/bear_extruder_and_x_axis) successor.
 
-![BearExxa V2 CAD assemnly](extra/images/assembly_01.jpg)
+![BearExxa V2 left view](extra/images/assembly_01.jpg)
 
+![BearExxa V2 right view](extra/images/assembly_02.jpg)
+
+[![OSHW CH000027 certified open source hardware](extra/oshw_cert_ch000027.png)](https://certification.oshwa.org/ch000027.html)
 
 ## Features
 
-  - Compatible with stock Prusa MK2.5(S, S+) and MK3(S, S+) hardware as well as Bear frame
+  - Compatible with stock Prusa MK3(S, S+) hardware as well as Bear frame
   - High print quality by solving both repetitive and random extrusion artifacts. Read our [Design Goals](extra/design_goals.md) for more information
   - High torque and cold extruder motor for the best reliability and print quality in all conditions
+  - Compatible with custom LDO motor with 13 teeth or Bondtech BMG motor with the standard 17 teeth
   - Light print head without compromising features
   - Short filament path
   - Built-in filament sensor
-  - Very concentric extruder gearing
   - Stiffer X axis
   - Efficient belt tensioning system
   - E3D Revo hotend with quick swap nozzles
-  - Support multicolour printing (MMU or ERCF)
-  - Quick and easy to service
+  - Super quick and easy to service
   - Optimized for high reliability
+  - Compatible with Bondtech IDGA gears (optional)
+  - Support multicolour printing like MMU or ERCF (experimental)
   - Improved cable management
   - Special attention to safety with CE compliant hardware and careful testing
   - No special tools, no crimping, no soldering and no difficult adjustments required during the assembly
   - Detailed assembly guides and documentation
-  - Fully open source
+  - Certified open source hardware by OSHWA, certification ID [CH000027](https://certification.oshwa.org/ch000027.html)
  
 :arrow_right: [Read our detailed Design Goals](extra/design_goals.md) to understand how we engineered those features.
 
@@ -59,9 +63,7 @@ This project is only to provide an alternative extruder and X axis to your Prusa
 
 ## Project Status
 
-Status: Beta 6 release done
-
-This project is on hold for now. It's provided "as is" for any adventurous users interested in having a good extruder for their Prusa or Bear. The beta version of the BearExxa V2 provided here is fully functional and safe to use. The end goal is to provide a kit with all the parts and an improved stepper and hardware for better print quality and reliability (read our [Design Goals](extra/design_goals.md)).
+Status: Building RC1 release
 
 
 ## How To
@@ -80,7 +82,14 @@ How to print, build and start using the BearExxa V2:
 
 ## Compatibility
 
-The BearExxa V2 is compatible with both Prusa MK2.5(S, S+) and MK3(S, S+). The original and Bear frames are both supported. The stock firmware can be used except for the initial calibration (self tests) for which we provide our own firmware.
+The BearExxa V2 is compatible with Prusa MK3(S, S+). The original and Bear frames are both supported. The stock firmware can be used except for the initial calibration (self tests) for which we provide our own firmware.
+
+  - :green_circle: Prusa MK3, MK3S and MK3S+
+  - :green_circle: Original Prusa frame
+  - :green_circle: Bear Upgrade frame
+  - :yellow_circle: Original firmware partially supported ([more info](doc/compatibility.md)). We provide a modified firmware for easier use
+  - :red_circle: Prusa MK2, MK2.5, MK2.5S
+  - :red_circle: Prusa MK3(S, S+) extruder on BearExxa X axis (without BearExxa extruder)
 
 :arrow_right: [Read all the compatibilities in details here](doc/compatibility.md)
 
@@ -95,23 +104,23 @@ The BOM includes the list of printed parts and hardware needed.
 
 ## Download
 
-Click here to download the printed parts for currently the recommended version (v2.0.0-beta.6):
+Click here to download the printed parts for currently the recommended version (v2.0.0-rc.1:
 
-[![Static Badge](https://img.shields.io/badge/download_bearexxa_v2_files-blue?style=for-the-badge)](../../releases/download/2.0.0-beta.6/bearexxa2_printed_parts.zip)
+[![Static Badge](https://img.shields.io/badge/download_bearexxa_v2_files-blue?style=for-the-badge)](../../releases/download/2.0.0-rc.1/bearexxa2_printed_parts.zip)
 
 
 
 ## Print Settings
 
 > [!WARNING]
-> Follow the recommended print settings and [**calibrate your extrusion multiplier**](https://guides.bear-lab.com/Guide/Extrusion+multiplier+and+filament+diameter/8) before printing the parts.
+> Follow the recommended print settings and [**calibrate your extrusion multiplier**](https://www.ifixit.com/Guide/Extrusion+multiplier+and+filament+diameter/247678) before printing the parts.
 
 :arrow_right: [Read the print settings here](doc/print_settings.md)
 
 
 ## Assembly Guide
 
-For the current beta version we only provide a quick assembly guide.
+For the time being we only provide a quick assembly guide.
 
 :arrow_right: [Read the quick assembly guide here](doc/quick_assembly_guide/README.md)
 
@@ -130,18 +139,19 @@ Configurations needed for steppers and extruder values.
 
 ### Official optional parts
 
+  - Bondtech IDGA gears: [optional_parts/bondtech_idga](optional_parts/bondtech_idga)
   - Multicolour with MMU or ERCF: [optional_parts/mmu_ercf](optional_parts/mmu_ercf)
   - Reverse Bowden: [optional_parts/reverse_bowden](optional_parts/reverse_bowden)
-  - X-end tensioner for E3D toothed idler: [optional_parts/x_end_idler_tensioner_e3d](optional_parts/x_end_idler_tensioner_e3d)
+  - X-end tensioner for original Prusa smooth idler: [optional_parts/x_end_idler_tensioner_mk3_smooth](optional_parts/x_end_idler_tensioner_mk3_smooth)
 
-Click here to download all optional parts (v2.0.0-beta.6):
+Click here to download all optional parts (v2.0.0-rc.1):
 
-[![Static Badge](https://img.shields.io/badge/download_optional_parts-blue?style=for-the-badge)](../../releases/download/2.0.0-beta.6/bearexxa2_optional_parts.zip)
+[![Static Badge](https://img.shields.io/badge/download_optional_parts-blue?style=for-the-badge)](../../releases/download/2.0.0-rc.1/bearexxa2_optional_parts.zip)
 
 
 ### Community's optional parts
 
-Find optional parts designed by the community at [guides.bear-lab.com/Wiki/community_optional_parts](https://guides.bear-lab.com/Wiki/community_optional_parts).
+Find optional parts designed by the community at [ifixit.com/Wiki/Bear_Community_Optional_Parts](https://www.ifixit.com/Wiki/Bear_Community_Optional_Parts).
 
 
 ## Official Kit
@@ -205,12 +215,13 @@ Massive thank you in advance :heart:
 - [René Jurack](https://rene-jurack.de) for helping me on CFD simulation for the nozzle fan duct
 - [Credits from BearExxa V1](https://github.com/gregsaun/bear_extruder_and_x_axis?tab=readme-ov-file#credit-and-inspiration) related to X Ends: Vecko Kojchevski, Arnaud Rousseau and Jon Madden
 - Keith Bennett for making the [Prusa AIO firmware](https://github.com/thisiskeithb/PrusaAIO) compatible
+- [iFixit](https://www.ifixit.com/) for storing Bear projects assembly guides
 - [PoiTEE](https://x.com/PoiTEE) for the great talks and testing
 - [FilamentFrenzy](https://x.com/FilamentFrenzy) for having tested and make noise for an early version
-- Prusa Research for their MK2.5S and MK3S designs
+- Prusa Research for their MK3 designs
 - Adrian Bowyer for inventing [RepRap](https://reprap.org)
 
-Thank you everyone ❤️
+Thank you everyone :heart:
 
 
 ## License
