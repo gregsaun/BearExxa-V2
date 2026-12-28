@@ -8,7 +8,6 @@
 1. [Print quality](#print-quality)
 1. [Reliability](#reliability)
 1. [Weight, rigidity and speed](#weight-rigidity-and-speed)
-1. [Custom extruder motor](#custom-extruder-motor)
 1. [Serviceability and maintenance](#serviceability-and-maintenance)
 1. [Safety](#safety)
 1. [FAQ](#faq)
