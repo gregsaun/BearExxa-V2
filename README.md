@@ -35,7 +35,7 @@ This is the repository for the Bear EXtruder and X Axis version 2 also called "B
   - Compatible with stock Prusa MK3(S, S+) hardware as well as Bear frame
   - High print quality by solving both repetitive and random extrusion artifacts. Read our [Design Goals](extra/design_goals.md) for more information
   - High torque and cold extruder motor for the best reliability and print quality in all conditions
-  - Compatible with our custom LDO motor with 13 teeth pinion or standard Nema 17 pancake with the Bondtech 17 teeth pinion
+  - Compatible with two extruder motor types: custom LDO motor with 13 teeth pinion or standard NEMA 17 pancake with the Bondtech 17 teeth pinion
   - Light print head without compromising features
   - Short filament path
   - Built-in filament sensor
@@ -86,8 +86,8 @@ How to print, build and start using the BearExxa V2:
   - :green_circle: Prusa MK3, MK3S and MK3S+
   - :green_circle: Original Prusa frame
   - :green_circle: Bear Upgrade frame
-  - :green_circle: Custom LDO extruder motor with 13 teeth pinion
-  - :green_circle: Nema 17 pancake extruder motor with Bondtech 17 teeth pinion
+  - :green_circle: Custom extruder motor with 13 teeth pinion
+  - :green_circle: Standard extruder motor with Bondtech 17 teeth pinion
   - :green_circle: Custom Prusa firmware
   - :yellow_circle: Original firmware is partially supported. We provide a custom Prusa firmware
   - :red_circle: Prusa MK2, MK2S, MK2.5 and MK2.5S
