@@ -27,7 +27,7 @@ This extruder improves print quality by using a geared extruder, a well engineer
 
 #### Random extrusion artifacts and precision
 
-The first crucial aspect to get quality prints is to handle the filament precisely and as rigid as possible down the melt zone.
+The first crucial aspect to get quality prints is to handle the filament precisely and as rigidly as possible down the melt zone.
 
 To achieve this we use a perfectly aligned, **short and smooth filament path** to reduce friction. The path is shorter than on the original MK3(S, S+).
 
@@ -52,15 +52,15 @@ All these features explaoned in this section **improve random extrusion artifact
 
 The extruder uses a gear ratio of 3:1 or almost 4:1 with the custom [LDO](https://ldomotors.com/) motor. 
 
-We took extra care of the custom motor gear **to have the best concentricity possible and to reduce wear**. Concentricity produce a smoother filament motion and taking care of wear makes this concentricity stable over time.
+We took extra care of the custom motor gear **to have the best concentricity possible and to reduce wear**. Greather concentricity produces a smoother filament motion and taking care of the wear makes it stable over time.
 
-To achieve a perfect concentricty we have machined the tooth on the motor shaft directly.
+To achieve a perfect concentricty we have machined the pinion teeth on the motor shaft directly.
 
 ![BearExxa V2 hotend cooling](images/custom_ldo_motor_02.jpg)
 
 To reduce the wear on every teeth we use a coprime gear ratio, hardened teeth, large surface of contact and a not to small number of teeth (small number of tooth affects negatively the tooth shape).
 
-The custom LDO motor also has enough torque **to reduce repetitive artifacts due to torque variations** of its internal steps, this is another reason why we went with a larger Nema 17 pancake motor. This is particularly helpful when the pressure increases in the hotend due to non-optimal settings or other common issues (wider extrusion, partial clog, too high flow rate, too much temperature variaiton in the hotend, etc.).
+The custom LDO motor also has enough torque **to reduce repetitive artifacts due to torque variations** of its internal steps, this is another reason why we went with a larger NEMA 17 pancake motor. This is particularly helpful when the pressure increases in the hotend due to non-optimal settings or other common issues (wider extrusion, partial clog, too high flow rate, too much temperature variaiton in the hotend, etc.).
 
 Optionally we also **support the Bondtech IDGA gears** that has the main hobb gear machined on its shaft to reduce eccentricity. With our custom motor and larger bearings, we found the difference to not be big enough compared to the extra cost (we can't reuse the main Bondtech gear of the MK3). So the BearExxa is designed for standard gear but has Bondtech IDGA support in option.
 
@@ -84,11 +84,11 @@ Reliability is a strong goal of this extruder. First we use a NEMA 17 pancake mo
 
 After multiple testing with belts and planetary gearboxes we found that **a single stage of spur gears is the best compromise**. It's light, easy to assemble and has a very low part count, which means less parts can fail.
 
-We use the Bondtech gear shaft and hobb gears, but we **replaced the original bearings by larger ones** to increase lifespan (and smoothness).
+We decided to use the Bondtech 50 teeth gear shaft but we **replaced the original bearings by larger ones** to increase lifespan (and smoothness).
 
 ![BearExxa V2 bearings](images/bearing_02.jpg)
 
-We use the E3D Revo Micro hotend for its professional support and compliances with worldwide regulations. We **optimized the hotend airflow for the best heatbreak performance** possible, low noise and to avoid grabbing tiny hairs (strings).
+We selected the E3D Revo Micro hotend for its professional support and compliances with worldwide regulations. We **optimized the hotend airflow for the best heatbreak performance** possible, low noise and to avoid grabbing tiny hairs (strings).
 
 We placed the **nozzle fan blower in vertical** to maximise the lifespan of its bearings, to not get warmer air when the extruder is close to the bed and, once again, to avoid getting strings in the fan blades.
 
@@ -96,7 +96,7 @@ Unlike the Original Prusa MK3S and MK3S+ extruder, the **filament path is in one
 
 ![BearExxa V2 unibody filament path](images/unibody_filament_path.jpg)
 
-Every printed parts have been tested carefully. They are design for FFF 3D printing and with optimized settings. We use many tricks to make the best parts possible. For exemple, when rigidity or brittleness could be an issue, we made internal reinforcements within the infill to reduce any risks (no special slicer swtringa are required).
+Every printed parts have been tested carefully. They are designed for FFF 3D printing and with optimized settings. We use many tricks to make the best parts possible. For exemple, when rigidity or brittleness could be an issue, we made internal reinforcements within the infill to reduce any risks (no special slicer swtringa are required).
 
 Everywhere it was possible, we **reduced the parts count**. Lower number means less potential failures. Check the number of screws and bolts in our BOM to gdr an idea!n
 
