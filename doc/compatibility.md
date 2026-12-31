@@ -42,7 +42,8 @@ This firmware is compatible with Prusa MK3(S, S+) only. MK2(S) and MK2.5(S) are 
 
 #### Original Prusa firmware
 
-> [!IMPORTANT] This is provided for information but we do not recommend to use the original Prusa firmware. Use the BearExxa V2 Prusa Firmware instead.
+> [!IMPORTANT]
+> This is provided for information but we do not recommend to use the original Prusa firmware. Use the BearExxa V2 Prusa Firmware instead.
 
 The stock Prusa firmware is supported with the following conditions:
 - Self tests and XYZ calibrations need to be done with the [BearExxa V2 Prusa firmware](#bearexxa-v2-prusa-firmware) and then you have to flash the stock Prusa firmware. All the normal printing routines, including first layer calibrations, will work as normal with the stock Prusa firmware
