@@ -35,7 +35,7 @@ This is the repository for the Bear EXtruder and X Axis version 2 also called "B
   - Compatible with stock Prusa MK3(S, S+) hardware as well as Bear frame
   - High print quality by solving both repetitive and random extrusion artifacts. Read our [Design Goals](extra/design_goals.md) for more information
   - High torque and cold extruder motor for the best reliability and print quality in all conditions
-  - Compatible with custom LDO motor with 13 teeth or Bondtech BMG motor with the standard 17 teeth
+  - Compatible with our custom LDO motor with 13 teeth pinion or standard Nema 17 pancake with the Bondtech 17 teeth pinion
   - Light print head without compromising features
   - Short filament path
   - Built-in filament sensor
@@ -83,14 +83,14 @@ How to print, build and start using the BearExxa V2:
 
 ## Compatibility
 
-The BearExxa V2 is compatible with Prusa MK3(S, S+). The original and Bear frames are both supported. The stock firmware can be used except for the initial calibration (self tests) for which we provide our own firmware.
-
   - :green_circle: Prusa MK3, MK3S and MK3S+
   - :green_circle: Original Prusa frame
   - :green_circle: Bear Upgrade frame
-  - :green_circle: Custom firmware
-  - :yellow_circle: Original firmware is partially supported ([more info](doc/compatibility.md)). We provide a custom firmware
-  - :red_circle: Prusa MK2, MK2.5, MK2.5S
+  - :green_circle: Custom LDO extruder motor with 13 teeth pinion
+  - :green_circle: Nema 17 pancake extruder motor with Bondtech 17 teeth pinion
+  - :green_circle: Custom Prusa firmware
+  - :yellow_circle: Original firmware is partially supported. We provide a custom Prusa firmware
+  - :red_circle: Prusa MK2, MK2S, MK2.5 and MK2.5S
   - :red_circle: Prusa MK3(S, S+) extruder on BearExxa X axis (without BearExxa extruder)
 
 :arrow_right: [Read all the compatibilities in details here](doc/compatibility.md)
@@ -129,10 +129,10 @@ For the time being we only provide a quick assembly guide.
 
 ## Configuration
 
-Configurations needed for steppers and extruder values.
+Configurations for firmware and slicer.
 
 > [!NOTE]
-> The configuration for the Original Prusa MK2.5(S, S+) and MK3(S, S+) is covered in the assembly guide.
+> The configuration for the Original Prusa MK3(S, S+) is covered in the assembly guide.
 
 ➡️ [Find the configuration here](doc/config)
 
@@ -162,7 +162,7 @@ Find optional parts designed by the community at [ifixit.com/Wiki/Bear_Community
 > The official kit is available on demand, please [contact me](#community-help-and-contact) if you like to get one.
 
 ### What's included
-  - Custom extruder motor by LDO Motors (read the [Design Goals](extra/design_goals.md) for more information)
+  - Custom extruder motor by LDO Motors with 13 teeth pinion (read the [Design Goals](extra/design_goals.md) for more information)
   - Hotend fan with tachometer wire to pass Prusa firmware self tests and have extra safety
   - Quality toothed idler with dual bearings and correctly sized flanges
   - Wires and textile sleeve for a clean wiring

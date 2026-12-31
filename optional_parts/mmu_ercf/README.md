@@ -5,7 +5,7 @@
 
 ### Introduction
 
-To make your BearExxa V2 capable of printing in multicolour with Prusa MMU or [ERCF by EtteGit](https://github.com/EtteGit/EnragedRabbitProject).
+These are the parts to make your BearExxa V2 capable of printing in multicolour with Prusa MMU or [ERCF by EtteGit](https://github.com/EtteGit/EnragedRabbitProject). We only provide the parts and documentation but **we don't have configurations** at the time being.
 
 The PTFE mount on the extruder is available in two options:
   - Reuse the Prusa hardware (brass insert and Festo coupling). Note that the brass insert is easy to remove in general
@@ -60,7 +60,6 @@ You can use the default PrusaSlicer print profile *0.20mm QUALITY @MK3* with 4 p
   - Detect thin walls : No
 
 
-
 ### Filament type
 
 The parts are designed for PETG and this is what we recommend. Please consider recycled filament and cardboard spool or masterspool. If you are using a different filament material you will need to account for the shrinkage in XY plane directly in the slicer.
@@ -76,14 +75,17 @@ The parts are designed for PETG and this is what we recommend. Please consider r
 | e_fs_lever_mmu2s             |     1    |      PETG      |  Black  |                         |
 | e_tensioner_mmu2s            |     1    |      PETG      |  Any    |                         |
 
-Note 1: Avoid eSUN PETG as some user reported that it might not block IR signal correctly. No other PETG have been reported to have this issue yet.
-
 
 ### Assembly
 
 Read the [assembly guide here](assembly_guide/mmu_assembly_guide.pdf)
 
 
+### Dimensions for MMU
+
+You can find all.the necessary lengths for your configuration in [/doc/config/mmu_ercf/e_body_mmu_dimensions.pdf](/doc/config/mmu_ercf/e_body_mmu_dimensions.pdf)
+
+
 ### CAD Files
 
-The native CAD (Fusion) and STEP files are available at [`/cad/optional_parts`](/cad/optional_parts)
+The native CAD (Fusion) and STEP files are available at [/cad/optional_parts](/cad/optional_parts)

@@ -2,40 +2,68 @@
 
 ## Compatibility
 
+
 ### Frame
 
-The BearExxa V2 is compatible with both Original and Bear frames of Prusa MK2.5(S, S+) and MK3(S, S+).
+The BearExxa V2 is compatible with both Original and Bear frames of Prusa MK3(S, S+).
+
+Original Prusa MK2(S) and MK2.5(S) frame are **not compatible**.
+
+
+### X axis
+
+#### Bearexxa V1 X axis
+
+The X axis of BearExxa V1 or BearMera (E3D Hemera) is compatible with the BearExxa V2 extruder.
+
+#### Original Prusa X axis and Extruder
+
+The BearExxa V2 extruder is **only compatible** with the Bear X axis.
+
+And the Bear X axis is **not compatible** with the Original Prusa extruder.
+
+The main reason is that the belt path is different.
+
+
+### Extruder motor
+
+Starting from RC1 release, the BearExxa V2 is compatible with those extruder motors:
+- Our custom LDO motor with a 13 teeth pinion from [our official kit](/README.md#official-kit)
+- Pancake motor Nema 17 25mm LDO 42STH25-1004AC or Bondtech BMG OSM 17HS10-0704S with the [Bondtech 17 teeth pinion](https://www.bondtech.se/product/motor-gear)
 
 
 ### Firmware
 
+#### BearExxa V2 Prusa firmware
+
+We have developed a custom firmware based on the latest Prusa firnware version. This is the official BearExxa V2 firmware. You can find more information at [github.com/bear-lab-3d/BearExxaV2-Prusa-Firmware](https://github.com/bear-lab-3d/BearExxaV2-Prusa-Firmware).
+
+This firmware is compatible with Prusa MK3(S, S+) only. MK2(S) and MK2.5(S) are **not compatible**.
+
 #### Original Prusa firmware
 
+> [!IMPORTANT] This is provided for information but we do not recommend to use the original Prusa firmware. Use the BearExxa V2 Prusa Firmware instead.
+
 The stock Prusa firmware is supported with the following conditions:
-- Self tests and XYZ calibrations need to be done with the [Bear calibration firmware](https://github.com/bear-lab-3d/Prusa-Firmware/releases/latest). All the normal printing routines, including first layer calibrations, will work as normal with the stock Prusa firmware. Note that you can also safely use the Bear calibration firmware for printing daily
+- Self tests and XYZ calibrations need to be done with the [BearExxa V2 Prusa firmware](#bearexxa-v2-prusa-firmware) and then you have to flash the stock Prusa firmware. All the normal printing routines, including first layer calibrations, will work as normal with the stock Prusa firmware
 - The thermal algorithm for the hotend introduced in the very latest Prusa firmwares can sometimes cause issues with the fast Revo heating. There are commands to use the previous standard method (we provide the documentation to do it)
-- For the **beta** release only: you will need to disable fan checks for prints and temporarily plug the stock hotend fan during self test procedure. The final version will be sold as a kit with a compatible fan and this will not be needed anymore
+- If you are using the official E3D Revo Micro fan (with two wires) youbhave to disable fan checks
+
+#### Klipper and Kalico
 
 > [!IMPORTANT]
-> This is the firmware we recommend for the best safeties and to keep all the functionalities provided by the Prusa firmware. We can provide full support to our customers with this firmware.
+> We can only provide limited support for this firmware
 
-The final release of BearExxa V2 will not disable or affect any safeties from the original Prusa firmware (and same applies for the Bear calibration firmware). The E3D Revo hotend is actually providing an extra safety in case of thermal runaway compared to the E3D V6 used in the Original Prusa.
+We provide some Klipper and Kalico parameters in [/doc/config/firmware]
 
-#### Other firmwares
+#### Prusa AIO Marlin 2.x
 
 > [!IMPORTANT]
-> We can only provide limited support to these firmwares.
+> We can't provide support for this firmware
 
-The BearExxa V2 is also compatible with the [Prusa AIO Marlin 2.x firmware](https://github.com/thisiskeithb/PrusaAIO). This firmware can run on some 32b boards. Thanks Keith for this impressive work!
-
-We will provide main Klipper parameters for the final version of BearExxa V2.
+[Prusa AIO Marlin 2.x firmware](https://github.com/thisiskeithb/PrusaAIO) has a version for BearExxa V2. This firmware can run on some 32b boards. Thanks Keith for this impressive work!
 
 
 ### MMU and ERCF
 
-The extruder is designed from scratch to be capable of multicolour printing with systems like Prusa MMU or ERCF.  You can find more information in the [optional parts](/README.md#optional-parts).
-
-
-### BearExxa V1, BearMera and Bondtech Bear X axis
-
-The X axis of BearExxa V1, BearMera (E3D Hemera) and Bear X axis and carriage for Prusa original Bondtech are all 100% compatible.
+The extruder is designed from scratch to be capable of multicolour printing with systems like Prusa MMU or ERCF but it is experimental as we only provide parts and some documentation but **not configurations**. You can find all informations in [optional parts/mmu_ercf](/optional_parts/mmu_ercf/).
