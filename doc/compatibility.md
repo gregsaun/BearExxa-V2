@@ -27,10 +27,12 @@ The main reason is that the belt path is different.
 
 ### Extruder motor
 
-Starting from RC1 release, the BearExxa V2 is compatible with those extruder motors:
-- Our custom LDO motor with a 13 teeth pinion from [our official kit](/README.md#official-kit)
-- Pancake motor Nema 17 25mm LDO 42STH25-1004AC or Bondtech BMG OSM 17HS10-0704S with the [Bondtech 17 teeth pinion](https://www.bondtech.se/product/motor-gear)
+Starting from RC1 release, the BearExxa V2 is compatible with those 3 stepper motors:
+- Our custom LDO motor (has a 13 teeth pinion) from [our official kit](/README.md#official-kit)
+- Pancake motor NEMA 17 25mm LDO 42STH25-1004AC with the [Bondtech 17 teeth pinion](https://www.bondtech.se/product/motor-gear)
+- Bondtech BMG OSM 17HS10-0704S with the [Bondtech 17 teeth pinion](https://www.bondtech.se/product/motor-gear)
 
+It is possible that other NEMA 17 pancake stepper are compatible. The most limiting factor would be the shaft length of 25mm. You will also have to determine the wiring of phases by yourself.
 
 ### Firmware
 
