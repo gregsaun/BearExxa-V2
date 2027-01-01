@@ -39,7 +39,7 @@ The hardware list below is to build the extruder and X from scratch. It does inc
 | M3 washer (DIN 125)                           |     2    |                |         no        |
 | PTFE tube 4x2, length 32mm +0.0/-0.5          |     1    |                |         no        |
 | Bondtech drivegears 1.75/5.0 (hobb gears)     |     1    |                |        yes        |
-| Bondtech motor gear 17 teeth                  |     1    | [Bondtech store](https://www.bondtech.se/product/motor-gear)     |         no        |
+| Bondtech motor pinion 17 teeth                |     1    | [Bondtech store](https://www.bondtech.se/product/motor-gear)     |         no        |
 | Bondtech shaft assembly gear 50 teeth         |     1    | [Bondtech store](https://www.bondtech.se/product/shaft-assembly) |         no        |
 | Bondtech shaft 3x20                           |     1    | [Bondtech store](https://www.bondtech.se/product/shafts)         |        yes        |
 | Bondtech shaft 3x32                           |     1    | [Bondtech store](https://www.bondtech.se/product/shafts)         |         no        |
@@ -76,7 +76,7 @@ The hardware list below is to build the extruder and X from scratch. It does inc
 | e_nozzle_fan_duct             |     1    |         |
 | e_pinda_mount                 |     1    |         |
 | e_tensioner                   |     1    |         |
-| tool_ptfe_cutter_32mm         |     1    |         |
+| tool_ptfe_cutter              |     1    |         |
 | x_carriage_13t *or*<br>x_carriage_17t  |     1    | For the custom extruder motor use the `_13t`<br>For other use the `_17t` |
 | x_carriage_back               |     1    |         |
 | x_carriage_cable_guide        |     1    |         |
