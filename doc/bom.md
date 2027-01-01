@@ -17,7 +17,7 @@ The hardware list below is to build the extruder and X from scratch. It does inc
 | M3 hex nylock nuts (DIN 985)                        |     2    |                                        |         no        |
 | Dowel pin, dia 5mm f8, length 16mm +0.2/-0.0        |     1    | [datasheet](/datasheet/shaft_5x16.pdf) |         no        |
 | 2GT 16T pulley 5mm bore                             |     1    |                                        |        yes        |
-| 2GT 20T toothed idler 5mm bore                      |     1    |                                        |         no        |
+| 2GT 20T toothed idler 5mm bore                      |     1    | [datasheet](/datasheet/idler_2gt_20t_6mm_toothed.pdf) |         no        |
 | Bearings LM8UU                                      |     4    |                                        |        yes        |
 | Smooth rods, dia 8mm H6, length 370mm               |     2    |                                        |        yes        |
 | Belt Gates LL-2GT RF, width 6mm, length 880mm       |     1    |                                        |        yes        |
