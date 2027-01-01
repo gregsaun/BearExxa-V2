@@ -33,14 +33,14 @@ The parts are designed for plain PETG (with exception of the nozzle fan duct) an
 | Part                       | Quantity |    Filament    | Color | Comment     |
 |----------------------------|:--------:|:--------------:|:-----:|-------------|
 | e_bearing_screw               |     1    |      PETG      |  Any  |             |
-| e_body_13t *or*<br>e_body_17t |     1    |      PETG      |  Any  | :warning: do not use single perimeter on top layer<br>For the custom extruder motor use the `_13t`<br>For other use the `_17t` |
+| e_body_13t *or*<br>e_body_17t |     1    |      PETG      |  Any  | :warning: do not use single perimeter on top layer<br><br>For the custom extruder motor use the `_13t`<br>For other use the `_17t` |
 | e_cover                       |     1    |      PETG      |  Any  |             |
 | e_fan_mount                   |     1    |      PETG      |  Any  |             |
 | e_fs_adapter                  |     1    |      PETG      |  Any  |             |
 | e_fs_cover                    |     1    |      PETG      | Black |             |
 | e_fs_lever                    |     1    |      PETG      | Black | Read Note 1 |
 | e_groove_mount                |     1    |      PETG      |  Any  |             |
-| e_motor_plate_13t *or*<br>e_motor_plate_17t |     1    |      PETG      |  Any  | :warning: do not use single perimeter on top layer<br>For the custom extruder motor use the `_13t`<br>For other use the `_17t` | 
+| e_motor_plate_13t *or*<br>e_motor_plate_17t |     1    |      PETG      |  Any  | :warning: do not use single perimeter on top layer<br><br>For the custom extruder motor use the `_13t`<br>For other use the `_17t` | 
 | e_nozzle_fan_duct             |     1    | Heat Resistant |  Any  | Read Note 2 |
 | e_nozzle_fan_duct_knob        |     1    |      PETG      |  Any  |             |
 | e_pinda_mount                 |     1    |      PETG      |  Any  |             |
