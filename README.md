@@ -122,9 +122,9 @@ Click here to download the printed parts for currently the recommended version (
 
 ## Assembly Guide
 
-For the time being we only provide a quick assembly guide.
+We are working on the assembly guide, it is not yet available
 
-:arrow_right: [Read the quick assembly guide here](doc/quick_assembly_guide/README.md)
+:arrow_right: [Read the quick assembly guide here]()
 
 
 ## Configuration
