@@ -62,6 +62,8 @@ The hardware list below is to build the extruder and X from scratch. It does inc
 
 ### Printed Parts
 
+See the [print settings](print_settings.md) to know how to print the parts.
+
 | Part                          | Quantity | Comment |
 |-------------------------------|:--------:|:--------|
 | e_bearing_screw               |     1    |         |
@@ -74,10 +76,12 @@ The hardware list below is to build the extruder and X from scratch. It does inc
 | e_groove_mount                |     1    |         |
 | e_motor_plate_13t *or*<br>e_motor_plate_17t |     1    | For the custom extruder motor use the `_13t`<br>For other use the `_17t` |
 | e_nozzle_fan_duct             |     1    |         |
+| e_nozzle_fan_duct_knob        |     1    |         |
 | e_pinda_mount                 |     1    |         |
 | e_tensioner                   |     1    |         |
+| e_washer                      |     2    |         (|
 | tool_ptfe_cutter              |     1    |         |
-| x_carriage_13t *or*<br>x_carriage_17t  |     1    | For the custom extruder motor use the `_13t`<br>For other use the `_17t` |
+| x_carriage_13t *or*<br>x_carriage_17t |     1    | For the custom extruder motor use the `_13t`<br>For other use the `_17t` |
 | x_carriage_back               |     1    |         |
 | x_carriage_cable_guide        |     1    |         |
 | x_end_idler                   |     1    |         |
