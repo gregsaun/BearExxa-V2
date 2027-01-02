@@ -52,6 +52,13 @@ The stock Prusa firmware is supported with the following conditions:
 - The thermal algorithm for the hotend introduced in the very latest Prusa firmwares can sometimes cause issues with the fast Revo heating. There are commands to use the previous standard method (we provide the documentation to do it)
 - If you are using the official E3D Revo Micro fan (with two wires) youbhave to disable fan checks
 
+You will also have to send the following g-code commands:
+```
+M350 E16   ;set 1/16 microstepping
+M92 E415   ;set esteps
+M500       ;save to eeprom
+```
+
 #### Klipper and Kalico
 
 > [!IMPORTANT]
